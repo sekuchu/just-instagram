@@ -1,0 +1,19 @@
+# Build outputs and large binaries
+*.apk
+*.idsig
+*.jks
+*.keystore
+*.dex
+*.png
+!assets/*.png
+work/base461.apk
+work/resources.txt
+work/manifest.xml.txt
+work/*.err
+work/shots/
+work/inspect/
+work/java_build/
+work/java_smali/
+work/cloned_assets/
+.freebuff/
+__pycache__/

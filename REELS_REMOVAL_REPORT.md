@@ -1,4 +1,4 @@
-# Instagram 461.0.0.0.0 — Reels removal + Scroll Control settings: build and test report
+# Instagram 461.0.0.0.0 Reels removal + Scroll Control settings: build and test report
 
 ## 1. Files
 
